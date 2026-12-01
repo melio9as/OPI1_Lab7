@@ -1,1 +1,4 @@
+
 Измененный вариант ddddddddddddddddddddddddddddddddddddddddddddddddddd# OPI1_Lab7
+
+OPI1_Lab7
